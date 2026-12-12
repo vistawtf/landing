@@ -3,19 +3,14 @@ import tailwindcss from '@tailwindcss/vite';
 
 import react from '@astrojs/react';
 
-import node from '@astrojs/node';
-
 export default defineConfig({
+  site: 'https://vista.wtf',
   vite: {
     plugins: [tailwindcss()]
   },
-  output: 'server',
+  output: 'static',
 
   integrations: [react()],
-
-  adapter: node({
-    mode: 'standalone'
-  }),
 
   server: {
     host: '0.0.0.0'
